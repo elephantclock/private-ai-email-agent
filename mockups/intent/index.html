@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Intent-native design mockups for Private Email Agent" />
+    <title>Private Email Agent — Intent UI Mockups</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/intent-tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#screen-content">Skip to content</a>
+
+    <div class="prototype">
+      <header class="app-bar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M7 10h18v12H7z" /><path d="M10 13l6 5 6-5" /><path d="M21 7.5l4 2.5-4 2.5" /></svg>
+          </span>
+          <span class="brand-name"><strong>Private</strong><small>Email Agent</small></span>
+        </div>
+
+        <div class="app-actions">
+          <button class="needs-button" data-screen-target="decision" type="button">
+            <span>Needs You</span>
+            <strong>3</strong>
+          </button>
+          <button class="agent-pill" data-action="open-agent" type="button">
+            <span class="live-dot"></span>
+            <span>Local · Approve</span>
+          </button>
+          <button class="round-control" data-action="toggle-theme" type="button" aria-label="Toggle theme">
+            <svg class="moon" viewBox="0 0 24 24"><path d="M19 15.5A8 8 0 018.5 5 8 8 0 1019 15.5z" /></svg>
+            <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5" /><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.5 5.5L7 7M17 17l1.5 1.5M18.5 5.5L17 7M7 17l-1.5 1.5" /></svg>
+          </button>
+          <button class="avatar" type="button" aria-label="Profile">NA</button>
+        </div>
+      </header>
+
+      <aside class="screen-rail" aria-label="Mockup screens">
+        <p>Major screens</p>
+        <button class="screen-tab is-active" data-screen-target="brief" type="button">
+          <span class="tab-icon"><svg viewBox="0 0 24 24"><path d="M5 6h14v12H5z" /><path d="M8 10h8M8 14h5" /></svg></span>
+          <span><strong>Brief</strong><small>Conversation home</small></span>
+        </button>
+        <button class="screen-tab" data-screen-target="decision" type="button">
+          <span class="tab-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" /><path d="M12 8v5M12 16v.1" /></svg></span>
+          <span><strong>Decision</strong><small>Needs You</small></span>
+        </button>
+        <button class="screen-tab" data-screen-target="mission" type="button">
+          <span class="tab-icon"><svg viewBox="0 0 24 24"><path d="M5 7h14v12H5zM8 7V5h8v2M8 12h8" /></svg></span>
+          <span><strong>Mission</strong><small>Active outcome</small></span>
+        </button>
+        <button class="screen-tab" data-screen-target="draft" type="button">
+          <span class="tab-icon"><svg viewBox="0 0 24 24"><path d="M5 19l4-.8L18 9.2 14.8 6 5.8 15zM13.5 7.3l3.2 3.2" /></svg></span>
+          <span><strong>Draft</strong><small>Reply for me</small></span>
+        </button>
+        <button class="screen-tab" data-screen-target="recall" type="button">
+          <span class="tab-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" /><path d="M16 16l4 4" /></svg></span>
+          <span><strong>Recall</strong><small>Search and memory</small></span>
+        </button>
+        <button class="screen-tab" data-screen-target="mail" type="button">
+          <span class="tab-icon"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="2" /><path d="M5 8l7 5 7-5" /></svg></span>
+          <span><strong>Mail</strong><small>Manual escape hatch</small></span>
+        </button>
+        <button class="screen-tab" data-screen-target="privacy" type="button">
+          <span class="tab-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-2.8 8-7 10-4.2-2-7-5.5-7-10V6z" /></svg></span>
+          <span><strong>Privacy</strong><small>Authority and AI</small></span>
+        </button>
+
+        <div class="rail-footer">
+          <button class="recall-button" data-screen-target="recall" type="button">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" /><path d="M16 16l4 4" /></svg>
+            <span>Recall</span>
+            <kbd>⌘K</kbd>
+          </button>
+        </div>
+      </aside>
+
+      <main class="screen-stage" id="screen-content">
+        <section class="screen is-active" data-screen="brief">
+          <div class="conversation-layout">
+            <div class="conversation-column">
+              <div class="day-divider"><span>Today · Wednesday, 24 June</span></div>
+
+              <article class="opening-brief">
+                <p class="overline">Good afternoon, Alex</p>
+                <h1>Your email is under control.</h1>
+                <p class="lead">Two decisions need you. Six outcomes are moving. One promise is due tomorrow.</p>
+
+                <div class="brief-lines">
+                  <button data-screen-target="decision" type="button">
+                    <span class="brief-number brief-number--attention">2</span>
+                    <span><strong>decisions need you</strong><small>One is time-sensitive</small></span>
+                    <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                  </button>
+                  <button data-screen-target="mission" type="button">
+                    <span class="brief-number brief-number--agent">6</span>
+                    <span><strong>outcomes are moving</strong><small>Three are waiting on others</small></span>
+                    <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                  </button>
+                  <button data-screen-target="draft" type="button">
+                    <span class="brief-number brief-number--success">1</span>
+                    <span><strong>promise is due tomorrow</strong><small>Draft and attachment are ready</small></span>
+                    <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                  </button>
+                </div>
+              </article>
+
+              <div class="suggestion-row" aria-label="Suggested intents">
+                <button data-screen-target="decision" type="button">Review what needs me</button>
+                <button data-action="show-waiting" type="button">What am I waiting for?</button>
+                <button data-action="handle-today" type="button">Handle today’s email</button>
+              </div>
+
+              <div class="conversation-turn conversation-turn--user">
+                <span class="turn-label">You</span>
+                <p>What am I waiting for?</p>
+              </div>
+
+              <div class="conversation-turn conversation-turn--agent">
+                <span class="turn-label">Private Email Agent</span>
+                <p class="agent-answer">You are waiting for six items. Two are overdue.</p>
+
+                <article class="typed-surface waiting-surface">
+                  <header class="surface-header">
+                    <div>
+                      <span class="surface-state surface-state--waiting">Waiting</span>
+                      <h2>Others owe you</h2>
+                    </div>
+                    <span class="provenance"><svg viewBox="0 0 24 24"><path d="M12 4l6 2.5V11c0 4-2.5 7-6 8.7C8.5 18 6 15 6 11V6.5z" /></svg>Local</span>
+                  </header>
+                  <div class="waiting-list">
+                    <button type="button" data-screen-target="mission">
+                      <span class="person-token">FS</span>
+                      <span><strong>Revised quotation</strong><small>Falcon Systems · promised Monday</small></span>
+                      <span class="delay">2 days</span>
+                    </button>
+                    <button type="button">
+                      <span class="person-token person-token--attention">NF</span>
+                      <span><strong>Payment confirmation</strong><small>Northstar · promised Friday</small></span>
+                      <span class="delay delay--overdue">4 days</span>
+                    </button>
+                    <button type="button">
+                      <span class="person-token person-token--neutral">SA</span>
+                      <span><strong>Signed agreement</strong><small>Samir & Co · promised yesterday</small></span>
+                      <span class="delay">1 day</span>
+                    </button>
+                  </div>
+                  <footer class="surface-footer">
+                    <button class="quiet-action" type="button">Show all 6</button>
+                    <button class="secondary-action" type="button">Prepare follow-ups</button>
+                  </footer>
+                </article>
+              </div>
+
+              <article class="outcome-receipt">
+                <span class="receipt-icon"><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10" /></svg></span>
+                <span><strong>18 routine actions handled</strong><small>Receipts filed, notifications cleared, and 3 drafts prepared.</small></span>
+                <button type="button">View</button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="decision">
+          <div class="studio-layout">
+            <aside class="conversation-context">
+              <p class="overline">Needs You</p>
+              <h2>Three decisions</h2>
+              <div class="context-list">
+                <button class="is-active" type="button">
+                  <span class="context-accent"></span>
+                  <span><small>Today · Falcon Systems</small><strong>Approve revised delivery date</strong></span>
+                </button>
+                <button type="button">
+                  <span class="context-accent context-accent--danger"></span>
+                  <span><small>Urgent · Northstar</small><strong>Verify changed bank details</strong></span>
+                </button>
+                <button type="button">
+                  <span class="context-accent context-accent--neutral"></span>
+                  <span><small>Today · Leila Hassan</small><strong>Choose a meeting time</strong></span>
+                </button>
+              </div>
+              <div class="context-note">
+                <span class="agent-glyph">✦</span>
+                <p>Needs You contains only decisions that require your authority or judgment.</p>
+              </div>
+            </aside>
+
+            <div class="focus-canvas">
+              <article class="typed-surface decision-surface">
+                <header class="surface-header">
+                  <div>
+                    <span class="surface-state surface-state--attention">Decision today</span>
+                    <p class="surface-context">Falcon Systems · Order FS-2041</p>
+                  </div>
+                  <span class="provenance"><svg viewBox="0 0 24 24"><path d="M12 4l6 2.5V11c0 4-2.5 7-6 8.7C8.5 18 6 15 6 11V6.5z" /></svg>Local</span>
+                </header>
+
+                <div class="surface-title">
+                  <h1>Approve revised delivery date</h1>
+                  <p>Falcon Systems cannot deliver the equipment on 28 June as agreed.</p>
+                </div>
+
+                <div class="decision-options">
+                  <button class="decision-option is-selected" type="button">
+                    <span class="radio"></span>
+                    <span><small>Option A · Recommended</small><strong>2 July</strong><em>No additional cost</em></span>
+                  </button>
+                  <button class="decision-option" type="button">
+                    <span class="radio"></span>
+                    <span><small>Option B</small><strong>28 June</strong><em>AED 1,200 expedited shipping</em></span>
+                  </button>
+                </div>
+
+                <section class="recommendation-panel">
+                  <span class="agent-glyph">✦</span>
+                  <div>
+                    <small>Recommendation</small>
+                    <h2>Accept 2 July</h2>
+                    <p>Current stock should last until 4 July, so the later date creates no expected operational gap.</p>
+                  </div>
+                </section>
+
+                <div class="fact-grid">
+                  <div><small>Fact</small><p>The supplier offered 2 July at no additional cost.</p></div>
+                  <div><small>Inference</small><p>Seven days of current stock should cover the delay.</p></div>
+                  <div><small>Authority</small><p>Changing an agreed delivery date requires your approval.</p></div>
+                </div>
+
+                <details class="evidence">
+                  <summary><span><svg viewBox="0 0 24 24"><path d="M5 7h14v12H5zM8 11h8M8 15h5" /></svg>Evidence from 3 messages and 1 inventory note</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5" /></svg></summary>
+                  <blockquote>“Our earliest no-cost delivery is now 2 July. We can retain 28 June with expedited freight.”</blockquote>
+                </details>
+
+                <footer class="action-bar">
+                  <button class="primary-action" data-action="approve-decision" type="button">Accept 2 July</button>
+                  <button class="secondary-action" data-screen-target="draft" type="button">Edit reply</button>
+                  <button class="quiet-action" type="button">I’ll handle this</button>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="mission">
+          <div class="studio-layout studio-layout--mission">
+            <aside class="conversation-context">
+              <p class="overline">Active outcomes</p>
+              <h2>Six Missions</h2>
+              <div class="mission-list">
+                <button class="is-active" type="button">
+                  <span class="mission-chip mission-chip--agent">In progress</span>
+                  <strong>Resolve damaged shipment</strong>
+                  <small>Waiting for collection date</small>
+                  <i><b style="width: 74%"></b></i>
+                </button>
+                <button type="button">
+                  <span class="mission-chip mission-chip--waiting">Waiting</span>
+                  <strong>Collect revised supplier quote</strong>
+                  <small>Follow-up scheduled Thursday</small>
+                  <i><b style="width: 46%"></b></i>
+                </button>
+                <button type="button">
+                  <span class="mission-chip mission-chip--attention">Needs you</span>
+                  <strong>Collect overdue payment</strong>
+                  <small>Bank details changed</small>
+                  <i><b style="width: 62%"></b></i>
+                </button>
+              </div>
+            </aside>
+
+            <div class="focus-canvas mission-canvas">
+              <article class="typed-surface mission-surface">
+                <header class="surface-header">
+                  <div>
+                    <span class="surface-state surface-state--agent">In progress</span>
+                    <p class="surface-context">Mission · Created 22 June</p>
+                  </div>
+                  <div class="surface-tools">
+                    <span class="provenance"><svg viewBox="0 0 24 24"><path d="M12 4l6 2.5V11c0 4-2.5 7-6 8.7C8.5 18 6 15 6 11V6.5z" /></svg>Local</span>
+                    <button class="tool-button" type="button">Pause</button>
+                  </div>
+                </header>
+
+                <div class="surface-title">
+                  <h1>Resolve damaged shipment</h1>
+                  <p>Receive a replacement unit without additional charge and return the damaged unit.</p>
+                </div>
+
+                <div class="mission-state">
+                  <div>
+                    <small>Current state</small>
+                    <h2>Replacement approved</h2>
+                    <p>Falcon Systems approved the replacement. Waiting for a collection date.</p>
+                  </div>
+                  <div class="next-action">
+                    <small>Next action</small>
+                    <strong>Follow up tomorrow</strong>
+                    <span>If collection is not confirmed by 10:00</span>
+                  </div>
+                </div>
+
+                <div class="mission-body">
+                  <section>
+                    <p class="overline">Timeline</p>
+                    <ol class="timeline">
+                      <li class="is-current"><span></span><div><small>Today · 11:42</small><strong>Replacement approved</strong><p>No replacement or collection charge.</p></div></li>
+                      <li><span></span><div><small>Yesterday · 15:08</small><strong>Evidence sent</strong><p>Damage photos, serial number, and delivery note.</p></div></li>
+                      <li><span></span><div><small>Monday · 09:26</small><strong>Damage reported</strong><p>Warehouse reported a cracked enclosure.</p></div></li>
+                    </ol>
+                  </section>
+
+                  <aside class="plan-panel">
+                    <div class="plan-title"><span class="agent-glyph">✦</span><div><strong>Agent plan</strong><small>Approve mode</small></div></div>
+                    <ol>
+                      <li class="done"><span>✓</span>Report damage with evidence</li>
+                      <li class="done"><span>✓</span>Secure replacement approval</li>
+                      <li class="current"><span>3</span>Confirm collection date</li>
+                      <li><span>4</span>Track replacement delivery</li>
+                      <li><span>5</span>Confirm return completed</li>
+                    </ol>
+                    <button class="agent-action" type="button" data-action="follow-up">Follow up now</button>
+                  </aside>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="draft">
+          <div class="split-conversation-layout">
+            <aside class="mini-conversation">
+              <div class="conversation-turn conversation-turn--user">
+                <span class="turn-label">You</span>
+                <p>Tell Kareem the replacement is fine, and ask for the collection date.</p>
+              </div>
+              <div class="conversation-turn conversation-turn--agent">
+                <span class="turn-label">Private Email Agent</span>
+                <p>I prepared a reply. It confirms the replacement without making a new commitment.</p>
+              </div>
+              <div class="interpretation-contract">
+                <small>You asked me to</small>
+                <p>✓ Confirm replacement approval</p>
+                <p>✓ Ask for collection date</p>
+                <p>✕ Make no financial commitment</p>
+              </div>
+            </aside>
+
+            <div class="focus-canvas">
+              <article class="typed-surface draft-surface">
+                <header class="surface-header">
+                  <div>
+                    <span class="surface-state surface-state--agent">Draft ready</span>
+                    <p class="surface-context">Reply to Kareem Saeed</p>
+                  </div>
+                  <span class="provenance"><svg viewBox="0 0 24 24"><path d="M12 4l6 2.5V11c0 4-2.5 7-6 8.7C8.5 18 6 15 6 11V6.5z" /></svg>Local</span>
+                </header>
+
+                <div class="mail-fields">
+                  <label><span>To</span><input value="Kareem Saeed <kareem@falcon.example>" /></label>
+                  <label><span>Subject</span><input value="Re: Damaged shipment FS-2041" /></label>
+                </div>
+
+                <textarea class="draft-editor">Hi Kareem,
+
+Thank you for confirming the replacement at no additional charge.
+
+Please confirm the collection date for the damaged unit when it is available. Once confirmed, we will make sure it is ready for pickup.
+
+Regards,
+Alex</textarea>
+
+                <div class="send-checks">
+                  <span>✓ Answers the open question</span>
+                  <span>✓ No financial commitment</span>
+                  <span>✓ No attachment required</span>
+                </div>
+
+                <details class="evidence">
+                  <summary><span><svg viewBox="0 0 24 24"><path d="M5 7h14v12H5zM8 11h8M8 15h5" /></svg>Why this draft is safe to send</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5" /></svg></summary>
+                  <p>The draft acknowledges the approved replacement and requests the only missing information. It does not accept cost or schedule changes.</p>
+                </details>
+
+                <footer class="action-bar">
+                  <button class="primary-action" data-action="send-draft" type="button">Send reply</button>
+                  <button class="secondary-action" type="button">Save draft</button>
+                  <button class="quiet-action" type="button">Try another version</button>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="recall">
+          <div class="recall-backdrop">
+            <section class="recall-palette pea-glass-control">
+              <header>
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" /><path d="M16 16l4 4" /></svg>
+                <input value="proposal with the longer warranty" aria-label="Recall search" />
+                <kbd>esc</kbd>
+              </header>
+              <div class="recall-context">
+                <span>Searching Mail, Missions, Documents, People, and Decisions</span>
+                <span class="provenance"><svg viewBox="0 0 24 24"><path d="M12 4l6 2.5V11c0 4-2.5 7-6 8.7C8.5 18 6 15 6 11V6.5z" /></svg>Local</span>
+              </div>
+
+              <div class="recall-results">
+                <p class="result-group-title">Best match</p>
+                <button class="result-row result-row--featured" type="button">
+                  <span class="file-icon"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h5" /></svg></span>
+                  <span><small>Document · Falcon Systems · 12 May</small><strong>Proposal v3.pdf</strong><em>Offered a 3-year warranty. Proposal v4 later reduced it to 1 year.</em></span>
+                  <span class="match-score">Best match</span>
+                </button>
+
+                <p class="result-group-title">Related</p>
+                <button class="result-row" type="button">
+                  <span class="file-icon file-icon--mail"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="2" /><path d="M5 8l7 5 7-5" /></svg></span>
+                  <span><small>Mail · Kareem Saeed · 12 May</small><strong>Re: Warranty and service term</strong><em>“We can include an extended three-year warranty…”</em></span>
+                  <span class="shortcut">↵</span>
+                </button>
+                <button class="result-row" type="button">
+                  <span class="file-icon file-icon--mission"><svg viewBox="0 0 24 24"><path d="M5 7h14v12H5zM8 7V5h8v2M8 12h8" /></svg></span>
+                  <span><small>Mission · Completed 20 May</small><strong>Select equipment supplier</strong><em>Falcon Systems selected after quote comparison.</em></span>
+                </button>
+              </div>
+
+              <footer>
+                <span><kbd>↑↓</kbd> Navigate</span>
+                <span><kbd>↵</kbd> Open</span>
+                <button type="button">Ask about these results</button>
+              </footer>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="mail">
+          <div class="mail-app">
+            <aside class="mail-folders">
+              <button class="back-to-agent" data-screen-target="brief" type="button">
+                <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+                Back to agent
+              </button>
+              <button class="compose" data-screen-target="draft" type="button"><svg viewBox="0 0 24 24"><path d="M5 19l4-.8L18 9.2 14.8 6 5.8 15z" /></svg>Compose</button>
+              <nav>
+                <button class="is-active" type="button"><span>Inbox</span><strong>12</strong></button>
+                <button type="button"><span>Starred</span></button>
+                <button type="button"><span>Sent</span></button>
+                <button type="button"><span>Drafts</span><strong>3</strong></button>
+                <button type="button"><span>Archive</span></button>
+              </nav>
+              <div class="account-card"><span>NA</span><div><strong>you@work.example</strong><small>Synced 2 min ago</small></div></div>
+            </aside>
+
+            <section class="message-list">
+              <header>
+                <div><p class="overline">All accounts</p><h1>Inbox</h1></div>
+                <button class="tool-button" type="button">Filter</button>
+              </header>
+              <div class="message-tabs"><button class="is-active">Primary</button><button>Updates</button><button>Receipts</button></div>
+              <button class="message-row is-active" type="button">
+                <span class="person-token">KS</span><span><small>Kareem · Falcon Systems <time>11:42</time></small><strong>Re: Damaged shipment FS-2041</strong><em>We have approved the replacement at no additional charge…</em><i>Mission · Handled</i></span>
+              </button>
+              <button class="message-row is-unread" type="button">
+                <span class="person-token person-token--attention">NF</span><span><small>Northstar Finance <time>11:30</time></small><strong>Updated payment instructions</strong><em>Please use the attached revised bank details…</em><i class="attention-tag">Needs You</i></span>
+              </button>
+              <button class="message-row is-unread" type="button">
+                <span class="person-token person-token--agent">LH</span><span><small>Leila Hassan <time>10:18</time></small><strong>Project review this week</strong><em>Would Thursday morning or Sunday afternoon work?</em><i class="agent-tag">Draft ready</i></span>
+              </button>
+              <button class="message-row" type="button">
+                <span class="person-token person-token--neutral">AD</span><span><small>Adobe <time>09:02</time></small><strong>Your monthly receipt</strong><em>Thank you for your payment. Your receipt is attached…</em><i>Filed</i></span>
+              </button>
+            </section>
+
+            <section class="thread-view">
+              <header class="thread-tools"><button>Archive</button><button>Snooze</button><button>More</button></header>
+              <div class="thread-content">
+                <section class="thread-summary">
+                  <div><small>Current state</small><h2>Waiting for collection date</h2><p>The replacement is approved. No action is needed unless collection is not confirmed tomorrow.</p></div>
+                  <span class="provenance"><span class="agent-glyph">✦</span>Local summary</span>
+                </section>
+                <div class="thread-heading"><div><h1>Damaged shipment FS-2041</h1><p>4 messages · Mission: Resolve damaged shipment</p></div><button data-screen-target="mission">Open Mission</button></div>
+                <article class="email-card">
+                  <header><span class="person-token">KS</span><span><strong>Kareem Saeed</strong><small>to me · 11:42</small></span><time>Today</time></header>
+                  <div><p>Hi Alex,</p><p>We have approved the replacement at no additional charge. Our logistics team will confirm the collection date shortly.</p><p>The replacement unit is reserved and ready to ship once the damaged unit is collected.</p><p>Regards,<br />Kareem</p></div>
+                </article>
+                <div class="thread-actions"><button class="agent-action" data-screen-target="draft">✦ Reply for me</button><button class="secondary-action">Follow up</button><button class="quiet-action">Reply</button></div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="privacy">
+          <div class="privacy-layout">
+            <div class="privacy-intro">
+              <span class="privacy-hero-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-2.8 8-7 10-4.2-2-7-5.5-7-10V6z" /><path d="M9 12l2 2 4-4" /></svg></span>
+              <p class="overline">Private by default</p>
+              <h1>You decide where intelligence runs.</h1>
+              <p>Core summaries, search, memory, and routine assistance can remain on this device. Connected models are used only within visible rules.</p>
+            </div>
+
+            <div class="privacy-settings">
+              <article class="settings-card">
+                <header><div><span class="settings-icon settings-icon--local"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-2.8 8-7 10-4.2-2-7-5.5-7-10V6z" /></svg></span><span><strong>Local AI</strong><small>Private and available offline</small></span></div><span class="enabled">Active</span></header>
+                <ul><li>Thread summaries</li><li>Search and memory</li><li>Commitment detection</li><li>Routine drafting</li></ul>
+              </article>
+
+              <article class="settings-card">
+                <header><div><span class="settings-icon settings-icon--connected"><svg viewBox="0 0 24 24"><path d="M7 16a4 4 0 01.5-8A5 5 0 0117 7a4 4 0 010 8z" /><path d="M9 19h6" /></svg></span><span><strong>Connected AI</strong><small>Claude · Optional for complex work</small></span></div><button class="toggle is-on" type="button"><span></span></button></header>
+                <div class="data-scope"><small>Allowed</small><span>Complex document analysis</span><span>Proposal comparison</span><small>Never allowed</small><span>Contracts marked confidential</span><span>Mail from family</span></div>
+                <button class="secondary-action" type="button">Review connection</button>
+              </article>
+
+              <article class="settings-card authority-settings">
+                <header><div><span class="settings-icon"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14" /><circle cx="9" cy="7" r="1.5" /><circle cx="15" cy="12" r="1.5" /><circle cx="11" cy="17" r="1.5" /></svg></span><span><strong>Agent authority</strong><small>What Private Email Agent may do</small></span></div></header>
+                <div class="segmented"><button>Suggest</button><button class="is-active">Approve</button><button>Autopilot</button></div>
+                <p>The agent can organize mail and prepare actions. Sending consequential replies requires your approval.</p>
+              </article>
+
+              <article class="settings-card audit-card">
+                <header><div><span class="settings-icon"><svg viewBox="0 0 24 24"><path d="M6 4h12v16H6zM9 8h6M9 12h6M9 16h4" /></svg></span><span><strong>Recent processing</strong><small>Complete provenance history</small></span></div><button class="quiet-action">View activity</button></header>
+                <div class="audit-row"><span class="local-dot"></span><span><strong>Thread summary</strong><small>Local · 11:42</small></span><em>No data shared</em></div>
+                <div class="audit-row"><span class="connected-dot"></span><span><strong>Proposal comparison</strong><small>Claude · Yesterday</small></span><em>2 selected PDFs</em></div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <form class="intent-composer pea-glass-control" id="intent-form">
+        <span class="agent-glyph" aria-hidden="true">✦</span>
+        <input id="intent-input" placeholder="Ask, delegate, or find anything…" autocomplete="off" />
+        <span class="composer-context" id="composer-context">Brief</span>
+        <button class="composer-icon" type="button" aria-label="Attach file">
+          <svg viewBox="0 0 24 24"><path d="M8 12.5l6-6a3 3 0 114 4l-8 8a5 5 0 11-7-7l8-8" /></svg>
+        </button>
+        <button class="composer-icon voice" type="button" data-action="voice" aria-label="Use voice">
+          <svg viewBox="0 0 24 24"><rect x="9" y="4" width="6" height="10" rx="3" /><path d="M6 11a6 6 0 0012 0M12 17v3M9 20h6" /></svg>
+        </button>
+        <button class="composer-submit" type="submit" aria-label="Send intent">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5" /></svg>
+        </button>
+      </form>
+
+      <div class="mobile-screen-picker">
+        <button type="button" data-action="open-picker"><span id="mobile-screen-name">Brief</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5" /></svg></button>
+        <div class="picker-menu" id="picker-menu">
+          <button data-screen-target="brief">Brief</button>
+          <button data-screen-target="decision">Decision</button>
+          <button data-screen-target="mission">Mission</button>
+          <button data-screen-target="draft">Draft</button>
+          <button data-screen-target="recall">Recall</button>
+          <button data-screen-target="mail">Mail</button>
+          <button data-screen-target="privacy">Privacy</button>
+        </div>
+      </div>
+
+      <aside class="agent-sheet" id="agent-sheet" aria-hidden="true">
+        <header><div><span class="live-dot"></span><span><strong>Local agent</strong><small>Ready · Approve mode</small></span></div><button data-action="close-sheet"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></svg></button></header>
+        <div class="agent-sheet-body">
+          <div class="agent-status-card"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-2.8 8-7 10-4.2-2-7-5.5-7-10V6z" /><path d="M9 12l2 2 4-4" /></svg><span><strong>Processing on this device</strong><small>No mailbox content is being sent to a connected model.</small></span></div>
+          <p class="overline">Working quietly</p>
+          <ul><li>Monitoring 6 active Missions</li><li>Tracking 4 external commitments</li><li>Watching 3 deadlines this week</li></ul>
+          <button class="danger-action" type="button" data-action="pause-agent">Pause autonomous actions</button>
+        </div>
+      </aside>
+
+      <div class="scrim" data-action="close-sheet"></div>
+
+      <div class="toast" id="toast" aria-live="polite">
+        <span><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10" /></svg></span>
+        <div><strong id="toast-title">Done</strong><small id="toast-message">Action completed.</small></div>
+        <button data-action="hide-toast">Dismiss</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

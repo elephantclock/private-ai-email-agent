@@ -1,0 +1,6 @@
+#include "../../Flutter/Flutter-Debug.xcconfig"
+#include "Warnings.xcconfig"
+
+// Keep local and CI debug builds independent of a personal Apple developer team.
+// Select a development team in Xcode to exercise Keychain Sharing at runtime.
+CODE_SIGNING_ALLOWED = NO

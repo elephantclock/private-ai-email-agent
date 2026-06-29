@@ -1,0 +1,176 @@
+:root {
+  color-scheme: light;
+
+  /* Brand */
+  --pea-private-900: #1e2519;
+  --pea-private-800: #2d3628;
+  --pea-private-700: #394633;
+  --pea-agent-600: #b58b2f;
+  --pea-agent-500: #c29b40;
+  --pea-agent-400: #d4aa4f;
+  --pea-attention-600: #a85c2f;
+  --pea-attention-500: #c06e3f;
+
+  /* Neutral */
+  --pea-canvas-50: #faf7f1;
+  --pea-canvas-100: #f5f0e8;
+  --pea-canvas-200: #eee8de;
+  --pea-canvas-300: #e8dcc6;
+  --pea-surface: #ffffff;
+  --pea-ink-950: #171915;
+  --pea-ink-700: #4d514b;
+  --pea-ink-500: #71766e;
+  --pea-border-300: #d0c9bb;
+  --pea-border-200: #e2ddd3;
+
+  /* Semantic */
+  --pea-local-600: #2f6b55;
+  --pea-success-600: #247a50;
+  --pea-warning-600: #9a641a;
+  --pea-danger-600: #b23a35;
+  --pea-info-600: #356f8a;
+  --pea-connected-600: #67558f;
+
+  --pea-local-soft: #e3eee8;
+  --pea-success-soft: #e4f0e9;
+  --pea-agent-soft: #f3ecd8;
+  --pea-attention-soft: #f5e8de;
+  --pea-warning-soft: #f5ecd9;
+  --pea-danger-soft: #f6e4e2;
+  --pea-info-soft: #e4edf1;
+  --pea-connected-soft: #ece8f3;
+
+  /* Type */
+  --pea-font-display: "Plus Jakarta Sans", "DM Sans", sans-serif;
+  --pea-font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --pea-font-arabic: "IBM Plex Sans Arabic", "Noto Sans Arabic", sans-serif;
+  --pea-font-mono: "JetBrains Mono", "SFMono-Regular", monospace;
+
+  --pea-type-micro: 0.6875rem;
+  --pea-type-caption: 0.75rem;
+  --pea-type-label: 0.8125rem;
+  --pea-type-body-sm: 0.875rem;
+  --pea-type-body: 1rem;
+  --pea-type-body-lg: 1.125rem;
+  --pea-type-title-sm: 1.25rem;
+  --pea-type-title-md: 1.625rem;
+  --pea-type-title-lg: 2.25rem;
+  --pea-type-display: 3.25rem;
+
+  /* Shape */
+  --pea-radius-precise: 6px;
+  --pea-radius-standard: 10px;
+  --pea-radius-surface: 14px;
+  --pea-radius-focus: 20px;
+  --pea-radius-capsule: 9999px;
+
+  /* Space */
+  --pea-space-1: 0.25rem;
+  --pea-space-2: 0.5rem;
+  --pea-space-3: 0.75rem;
+  --pea-space-4: 1rem;
+  --pea-space-5: 1.25rem;
+  --pea-space-6: 1.5rem;
+  --pea-space-8: 2rem;
+  --pea-space-10: 2.5rem;
+  --pea-space-12: 3rem;
+  --pea-space-16: 4rem;
+  --pea-space-20: 5rem;
+  --pea-space-24: 6rem;
+
+  --pea-page-gutter: clamp(1rem, 3vw, 3rem);
+  --pea-surface-padding: clamp(1rem, 2vw, 1.5rem);
+  --pea-section-gap: clamp(1.5rem, 4vw, 4rem);
+  --pea-conversation-width: 47.5rem;
+  --pea-reading-width: 45rem;
+
+  /* Elevation */
+  --pea-level-1: 0 1px 2px rgba(30, 37, 25, 0.06);
+  --pea-level-2: 0 6px 18px rgba(30, 37, 25, 0.09);
+  --pea-level-3: 0 18px 48px rgba(30, 37, 25, 0.16);
+  --pea-agent-glow: 0 5px 20px rgba(194, 155, 64, 0.2);
+
+  /* Motion */
+  --pea-duration-instant: 90ms;
+  --pea-duration-fast: 160ms;
+  --pea-duration-standard: 260ms;
+  --pea-duration-emphasis: 420ms;
+  --pea-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --pea-ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Semantic aliases */
+  --pea-bg-canvas: var(--pea-canvas-100);
+  --pea-bg-subtle: var(--pea-canvas-200);
+  --pea-bg-surface: var(--pea-surface);
+  --pea-text-primary: var(--pea-ink-950);
+  --pea-text-secondary: var(--pea-ink-500);
+  --pea-border: var(--pea-border-200);
+  --pea-action-primary: var(--pea-private-800);
+  --pea-action-primary-hover: var(--pea-private-900);
+  --pea-focus: var(--pea-agent-500);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --pea-canvas-50: #1b2019;
+  --pea-canvas-100: #151814;
+  --pea-canvas-200: #1b2019;
+  --pea-canvas-300: #333a2f;
+  --pea-surface: #222720;
+  --pea-ink-950: #f5f0e8;
+  --pea-ink-700: #d4d0c8;
+  --pea-ink-500: #b8b5ad;
+  --pea-border-300: #3c4438;
+  --pea-border-200: #30372d;
+
+  --pea-local-soft: #243b31;
+  --pea-success-soft: #253a2e;
+  --pea-agent-soft: #3d3522;
+  --pea-attention-soft: #442f24;
+  --pea-warning-soft: #41351f;
+  --pea-danger-soft: #432725;
+  --pea-info-soft: #25363e;
+  --pea-connected-soft: #342e42;
+
+  --pea-action-primary: var(--pea-agent-500);
+  --pea-action-primary-hover: var(--pea-agent-400);
+}
+
+.pea-glass-control {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: color-mix(in srgb, var(--pea-surface) 88%, transparent);
+  box-shadow: var(--pea-level-2);
+  backdrop-filter: blur(18px) saturate(115%);
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .pea-glass-control {
+    background: var(--pea-surface);
+  }
+}
+
+:focus-visible {
+  border-radius: var(--pea-radius-precise);
+  outline: 2px solid var(--pea-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .pea-glass-control {
+    background: var(--pea-surface);
+    backdrop-filter: none;
+  }
+}
+
